@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maa Ke Rules — ASAI Cookware Gift Pack Giveaway 🍳✨</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400;1,9..144,600&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Caveat:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --sage: #6B7F5E;
+  --sage-dark: #4A5E3C;
+  --sage-light: #A8BF96;
+  --plum: #5C3D5E;
+  --plum-light: #8B6A8D;
+  --mauve: #C4A0B0;
+  --copper: #B87333;
+  --copper-light: #D4A574;
+  --gold-ribbon: #C9A04E;
+  --cream: #FBF6F0;
+  --paper: #FFFCF8;
+  --warm-bg: #F7F0E8;
+  --ink: #2A1F1A;
+  --ink-mid: #4A3F38;
+  --muted: #7A6E65;
+  --card-bg: #FFFFFF;
+  --border: rgba(107,127,94,0.15);
+  --tag-color: #5C3D5E;
+  --hash-color: #6B7F5E;
+}
+
+* { margin:0; padding:0; box-sizing:border-box; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--paper);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+/* ── Floating steam particles ── */
+.steam-wrap { position:fixed; top:0; left:0; width:100%; height:100%; pointer-events:none; z-index:0; overflow:hidden; }
+.steam-particle {
+  position: absolute;
+  bottom: -20px;
+  opacity: 0;
+  animation: rise linear infinite;
+}
+@keyframes rise {
+  0%   { transform: translateY(0) translateX(0) scale(1); opacity:0; }
+  15%  { opacity:.3; }
+  50%  { transform: translateY(-50vh) translateX(30px) scale(1.3); opacity:.2; }
+  100% { transform: translateY(-110vh) translateX(-20px) scale(0.6); opacity:0; }
+}
+
+/* ── Instagram Banner ── */
+.ig-top, .ig-bottom {
+  background: linear-gradient(135deg, var(--sage-dark), var(--plum));
+  text-align: center;
+  padding: .6rem 1rem;
+  font-size: .6rem;
+  font-weight: 600;
+  color: #e0d8cc;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+.ig-top a, .ig-bottom a {
+  color: #f0e6d0;
+  text-decoration: none;
+  transition: color .3s;
+}
+.ig-top a:hover, .ig-bottom a:hover { color: #fff; }
+
+/* ── Hero ── */
+.hero {
+  position: relative;
+  background: linear-gradient(170deg, var(--warm-bg) 0%, #EDE4D8 40%, var(--mauve) 100%);
+  padding: 5rem 2rem 4rem;
+  text-align: center;
+  overflow: hidden;
+}
+.hero::before {
+  content: '';
+  position: absolute;
+  top: -80px; right: -80px;
+  width: 300px; height: 300px;
+  background: radial-gradient(circle, rgba(107,127,94,0.1) 0%, transparent 70%);
+  pointer-events: none;
+}
+.hero-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--sage), var(--plum));
+  color: #fff;
+  padding: .35rem 1.2rem;
+  border-radius: 20px;
+  font-size: .65rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+.hero h1 {
+  font-family: 'Fraunces', serif;
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--ink);
+  margin-bottom: .8rem;
+}
+.hero h1 em {
+  font-style: italic;
+  color: var(--plum);
+}
+.hero .sub {
+  font-size: 1rem;
+  color: var(--ink-mid);
+  max-width: 440px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+.hero-emoji {
+  font-size: 3.2rem;
+  display: block;
+  margin: 1.5rem auto 0;
+  animation: wiggle 2.5s ease-in-out infinite;
+}
+@keyframes wiggle {
+  0%, 100% { transform: rotate(-8deg); }
+  50% { transform: rotate(8deg); }
+}
+
+/* ── Content Container ── */
+.container {
+  position: relative;
+  z-index: 1;
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+section { padding: 3rem 0; }
+
+.section-label {
+  font-family: 'Caveat', cursive;
+  font-size: 1.1rem;
+  color: var(--copper);
+  margin-bottom: .5rem;
+}
+.section-title {
+  font-family: 'Fraunces', serif;
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: var(--ink);
+}
+
+/* ── Rules Board (the story) ── */
+.rules-board {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 2rem 1.8rem;
+  position: relative;
+  box-shadow: 0 8px 40px rgba(107,127,94,0.07);
+}
+.rules-board::before {
+  content: '🍳';
+  position: absolute;
+  top: -18px;
+  left: 24px;
+  font-size: 1.8rem;
+}
+.rules-board-title {
+  font-family: 'Fraunces', serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: var(--sage-dark);
+  margin-bottom: 1.2rem;
+  text-align: center;
+}
+.rules-board-subtitle {
+  text-align: center;
+  font-size: .8rem;
+  color: var(--muted);
+  margin-bottom: 1.5rem;
+  font-style: italic;
+}
+
+/* Individual rules */
+.rule-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1rem 0;
+  border-bottom: 1px dashed var(--border);
+}
+.rule-item:last-child { border-bottom: none; }
+.rule-number {
+  font-family: 'Fraunces', serif;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--copper);
+  flex-shrink: 0;
+  width: 32px;
+  text-align: center;
+}
+.rule-content {
+  flex: 1;
+}
+.rule-main {
+  font-size: .95rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: .3rem;
+  line-height: 1.5;
+}
+.rule-sub {
+  font-size: .82rem;
+  color: var(--ink-mid);
+  line-height: 1.6;
+}
+.rule-sub .amma-voice {
+  font-family: 'Caveat', cursive;
+  font-size: 1rem;
+  color: var(--plum);
+  font-weight: 600;
+}
+
+.rules-footer {
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  font-family: 'Caveat', cursive;
+  font-size: 1rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+/* ── Bonus: The Unspoken Rule ── */
+.bonus-card {
+  background: linear-gradient(135deg, var(--warm-bg), #F0E8DC);
+  border: 2px dashed var(--copper-light);
+  border-radius: 16px;
+  padding: 1.8rem;
+  margin-top: 2rem;
+  text-align: center;
+}
+.bonus-card h3 {
+  font-family: 'Fraunces', serif;
+  font-size: 1.1rem;
+  color: var(--copper);
+  margin-bottom: .8rem;
+}
+.bonus-card p {
+  font-size: .9rem;
+  line-height: 1.7;
+  color: var(--ink);
+}
+.bonus-card .highlight {
+  background: linear-gradient(to top, rgba(184,115,51,0.15) 40%, transparent 40%);
+  padding: 0 3px;
+  font-weight: 600;
+}
+
+/* ── The Comment ── */
+.comment-section {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 40px rgba(107,127,94,0.07);
+}
+.comment-header {
+  background: linear-gradient(135deg, var(--warm-bg), #E8DDD0);
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+}
+.comment-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--sage), var(--plum));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: .8rem;
+  font-weight: 700;
+  color: #fff;
+}
+.comment-user {
+  font-weight: 700;
+  font-size: .85rem;
+  color: var(--ink);
+}
+.comment-badge {
+  font-size: .65rem;
+  color: var(--ink-mid);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-left: auto;
+  background: rgba(107,127,94,0.12);
+  padding: .2rem .6rem;
+  border-radius: 8px;
+}
+.comment-body {
+  padding: 1.5rem 1.8rem;
+  font-size: .92rem;
+  line-height: 1.8;
+  color: var(--ink);
+}
+.comment-body .tag {
+  color: var(--tag-color);
+  font-weight: 700;
+}
+.comment-hashtags {
+  padding: 0 1.8rem 1.5rem;
+  font-size: .8rem;
+  color: var(--hash-color);
+  font-weight: 600;
+  line-height: 1.8;
+}
+
+/* ── CTA ── */
+.cta {
+  text-align: center;
+  padding: 3rem 0 2rem;
+}
+.cta h2 {
+  font-family: 'Fraunces', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: .8rem;
+  color: var(--ink);
+}
+.cta p {
+  font-size: .9rem;
+  color: var(--ink-mid);
+  max-width: 420px;
+  margin: 0 auto 1.5rem;
+  line-height: 1.6;
+}
+.cta-btn {
+  display: inline-block;
+  background: linear-gradient(135deg, var(--sage), var(--sage-dark));
+  color: #fff;
+  padding: .85rem 2.2rem;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: .85rem;
+  letter-spacing: .5px;
+  transition: transform .3s, box-shadow .3s;
+  box-shadow: 0 4px 20px rgba(107,127,94,0.25);
+}
+.cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(107,127,94,0.35);
+}
+.cta-sub {
+  margin-top: 1rem;
+  font-size: .72rem;
+  color: var(--muted);
+  letter-spacing: .5px;
+}
+
+/* ── Footer ── */
+.footer-main {
+  text-align: center;
+  padding: 2rem 1rem;
+  background: var(--warm-bg);
+  border-top: 1px solid var(--border);
+}
+.footer-main .ig-link {
+  color: var(--sage-dark);
+  text-decoration: none;
+  font-weight: 700;
+  font-size: .9rem;
+}
+.footer-main .made {
+  font-size: .65rem;
+  color: var(--muted);
+  margin-top: .4rem;
+  letter-spacing: .5px;
+}
+
+/* ── Divider ── */
+.divider {
+  text-align: center;
+  padding: 1.5rem 0;
+  font-size: 1.2rem;
+  color: var(--copper-light);
+  letter-spacing: 12px;
+}
+
+/* ── Scroll reveals ── */
+.reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (max-width: 480px) {
+  .hero h1 { font-size: 2rem; }
+  .hero { padding: 3.5rem 1.5rem 3rem; }
+  .rules-board { padding: 1.5rem 1.3rem; }
+  .comment-body { padding: 1.2rem 1.3rem; }
+  .section-title { font-size: 1.35rem; }
+}
+</style>
+</head>
+<body>
+
+<!-- IG Banner Top -->
+<div class="ig-top">📸 Entry by <a href="https://instagram.com/ink__and__papers" target="_blank">@ink__and__papers</a> — ASAI Cookware Giveaway</div>
+
+<!-- Floating steam -->
+<div class="steam-wrap" id="steam"></div>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero">
+  <span class="hero-badge">🍳 Mother's Day Giveaway</span>
+  <h1>Maa Ke Rules:<br>The <em>Unbreakable</em> Laws<br>of Our Kitchen</h1>
+  <p class="sub">Every Indian kitchen runs on Amma's constitution — unwritten, non-negotiable, and enforced with a single look. Here are mine, for the <strong>@asaicookware</strong> gift pack giveaway.</p>
+  <span class="hero-emoji">🫕</span>
+</section>
+
+<div class="container">
+
+  <div class="divider reveal">◆ ◆ ◆</div>
+
+  <!-- ═══ THE RULES ═══ -->
+  <section class="reveal">
+    <span class="section-label">📜 The Official Rulebook</span>
+    <h2 class="section-title">Amma's Kitchen Constitution — Chennai Edition</h2>
+
+    <div class="rules-board">
+      <h3 class="rules-board-title">⚖️ The Non-Negotiable Laws</h3>
+      <p class="rules-board-subtitle">Violations punishable by chappal, cold stare, or worst of all — no dessert.</p>
+
+      <div class="rule-item">
+        <span class="rule-number">1</span>
+        <div class="rule-content">
+          <div class="rule-main">🚫 Never enter the kitchen AFTER she's mopped the floor.</div>
+          <div class="rule-sub">The floor dries on Amma Standard Time, not yours. If you step on it with wet chappals, that's not a mistake — that's treason. <span class="amma-voice">"I just mopped! Are you blind or just testing me?"</span></div>
+        </div>
+      </div>
+
+      <div class="rule-item">
+        <span class="rule-number">2</span>
+        <div class="rule-content">
+          <div class="rule-main">🍚 Leftover rice is tomorrow's breakfast. No arguments.</div>
+          <div class="rule-sub">Curd rice, lemon rice, tamarind rice — yesterday's rice has nine lives. Wasting rice is not just wasteful, it's a <em>personal insult</em>. <span class="amma-voice">"There are people who don't have food, and you want to throw this?!"</span></div>
+        </div>
+      </div>
+
+      <div class="rule-item">
+        <span class="rule-number">3</span>
+        <div class="rule-content">
+          <div class="rule-main">🥄 The steel dabba has a system. DO NOT rearrange it.</div>
+          <div class="rule-sub">Mustard seeds on the left, jeera next, turmeric at the back. She finds everything by muscle memory. Move one dabba and the entire rasam becomes a crime scene. <span class="amma-voice">"Who touched my masala box?!"</span></div>
+        </div>
+      </div>
+
+      <div class="rule-item">
+        <span class="rule-number">4</span>
+        <div class="rule-content">
+          <div class="rule-main">☕ The filter coffee is HER department. Don't even try.</div>
+          <div class="rule-sub">The ratio, the decoction timing, the number of times you pour between tumblers — it's a proprietary algorithm she'll never share. <span class="amma-voice">"Your coffee tastes like hot water with attitude."</span></div>
+        </div>
+      </div>
+
+      <div class="rule-item">
+        <span class="rule-number">5</span>
+        <div class="rule-content">
+          <div class="rule-main">🍳 The non-stick pan is NOT for your experiments.</div>
+          <div class="rule-sub">That pan has survived 15 years of daily dosa duty. If you scratch it with a metal spoon, you're not just damaging cookware — you're ending a legacy. <span class="amma-voice">"Use the wooden ladle! How many times should I tell you?!"</span></div>
+        </div>
+      </div>
+
+      <div class="rules-footer">— The Kitchen, Chennai, since forever 🏠</div>
+    </div>
+
+    <!-- Bonus unspoken rule -->
+    <div class="bonus-card reveal">
+      <h3>🤫 The Unspoken Rule #6</h3>
+      <p>No matter how full you say you are, <span class="highlight">there's always room for one more idli</span>. And she already put it on your plate before you could say no. That's not a rule — that's love in stainless steel. 💛</p>
+    </div>
+  </section>
+
+  <div class="divider reveal">◆ ◆ ◆</div>
+
+  <!-- ═══ THE COMMENT ═══ -->
+  <section class="reveal">
+    <span class="section-label">💬 The Comment Drop</span>
+    <h2 class="section-title">My Maa Ke Rules Entry</h2>
+
+    <div class="comment-section">
+      <div class="comment-header">
+        <div class="comment-avatar">P</div>
+        <span class="comment-user">@ink__and__papers</span>
+        <span class="comment-badge">Contest Entry</span>
+      </div>
+      <div class="comment-body">
+My Amma's #1 kitchen rule? "Never step on the floor after I've mopped it." 🚫🧹 Violations are punishable by THE LOOK. Second rule — leftover rice is not "leftover," it's tomorrow's curd rice, lemon rice, or tamarind rice. Wasting rice? That's a personal insult. And the filter coffee? That's HER proprietary algorithm — ratio, timing, tumbler pours — and she'll never share it. My attempts taste like "hot water with attitude." ☕😂
+
+This Mother's Day, I'd love to upgrade her kitchen with the ASAI gift pack — she's kept the same non-stick pan alive for 15 years through sheer willpower and wooden ladles. She deserves cookware as legendary as her rules! 🍳💜
+
+Following <span class="tag">@asaicookware</span> ✅
+Tagging <span class="tag">@prash.x</span> — share your amma's kitchen rules too! 💐
+      </div>
+      <div class="comment-hashtags">
+#MaaKeRules #ASAICookware #MothersDay #GiveawayAlert #ChennaiKitchen #FilterCoffeeAlgorithm #AmmaKnowsBest #KitchenConstitution #CookwareUpgrade
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CTA ═══ -->
+  <section class="cta reveal">
+    <h2>🍳 Pick Me, ASAI Cookware!</h2>
+    <p>I documented Amma's entire kitchen constitution and built a website for it. If that's not dedication to Maa Ke Rules, nothing is.</p>
+    <a href="https://instagram.com/asaicookware" target="_blank" class="cta-btn">Visit @asaicookware →</a>
+    <div class="cta-sub">Winner gets the ASAI Gift Pack 🎁</div>
+  </section>
+
+</div>
+
+<!-- IG Banner Bottom -->
+<div class="ig-bottom">✨ Made with love by <a href="https://instagram.com/ink__and__papers" target="_blank">@ink__and__papers</a> ✨</div>
+
+<!-- Footer -->
+<div class="footer-main">
+  <a href="https://instagram.com/ink__and__papers" target="_blank" class="ig-link">📸 @ink__and__papers</a>
+  <div class="made">crafted with love, curd rice & wooden ladles 🥄</div>
+</div>
+
+<script>
+// Floating steam particles
+const steamC = document.getElementById('steam');
+const steamChars = ['♨️','☁️','💨','✧','∘'];
+for (let i = 0; i < 12; i++) {
+  const s = document.createElement('div');
+  s.className = 'steam-particle';
+  s.textContent = steamChars[Math.floor(Math.random() * steamChars.length)];
+  s.style.left = Math.random() * 100 + '%';
+  s.style.fontSize = (0.6 + Math.random() * 0.8) + 'rem';
+  s.style.animationDuration = (16 + Math.random() * 20) + 's';
+  s.style.animationDelay = (Math.random() * 18) + 's';
+  steamC.appendChild(s);
+}
+
+// Scroll reveals
+const revealEls = document.querySelectorAll('.reveal');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => entry.target.classList.add('visible'), i * 100);
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.15 });
+revealEls.forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
